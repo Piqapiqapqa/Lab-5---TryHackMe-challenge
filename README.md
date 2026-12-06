@@ -57,8 +57,7 @@ ftp> ls
 ftp> get note_to_jake.txt
 ```
 
-![FTP anonymous login](<img width="740" height="188" alt="FTP anonymous login" src="https://github.com/user-attachments/assets/abb5fbe7-8735-4376-b778-c9c7b7830ef8" />
-)
+![FTP anonymous login](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/9cddab90d52fcade6d9968b91154c7a332790829/FTP%20anonymous%20login.png)
 
 ![FTP directory listing and file transfer](<img width="917" height="382" alt="FTP directory listing and file transfer" src="https://github.com/user-attachments/assets/60008eec-2ab6-4ac3-9e4f-cbb7f9ad2013" />
 )
