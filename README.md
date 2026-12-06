@@ -3,7 +3,7 @@
 ## Target
 
 - Challenge : Brooklyn Nine Nine (TryHackMe (https://tryhackme.com/room/))
-- Target IP: `10.48.166.183`
+- Target IP: 10.48.166.183
 - Attacking machine: Kali Linux
 
 ## Methodology
@@ -25,7 +25,7 @@ Ran an aggressive scan against the target to identify open ports, services, and 
 nmap -A 10.48.166.183
 ```
 
-**Results:**
+Results:
 
 | Port | State | Service | Version |
 |------|-------|---------|---------|
@@ -35,7 +35,8 @@ nmap -A 10.48.166.183
 
 Key finding: **Anonymous FTP login is allowed** (`ftp-anon: Anonymous FTP login allowed (FTP code 230)`), and the FTP listing showed a file called `note_to_jake.txt`.
 
-![Nmap scan output](images/nmap_scan_output.png)
+![Nmap scan output](<img width="798" height="782" alt="nmap scan output" src="https://github.com/user-attachments/assets/3ed6eab2-1d04-4401-8ea8-6a32eaf205d8" />
+)
 
 ---
 
@@ -57,9 +58,11 @@ ftp> ls
 ftp> get note_to_jake.txt
 ```
 
-![FTP anonymous login](images/ftp_login.png)
+![FTP anonymous login](<img width="740" height="188" alt="FTP anonymous login" src="https://github.com/user-attachments/assets/abb5fbe7-8735-4376-b778-c9c7b7830ef8" />
+)
 
-![FTP directory listing and file transfer](images/ftp_file_transfer.png)
+![FTP directory listing and file transfer](<img width="917" height="382" alt="FTP directory listing and file transfer" src="https://github.com/user-attachments/assets/60008eec-2ab6-4ac3-9e4f-cbb7f9ad2013" />
+)
 
 ---
 
@@ -71,7 +74,8 @@ cat note_to_jake.txt
 
 **Contents :** A message from Amy warning Jake that his password is too weak and that Holt will be upset if someone hacks into the nine nine hinting at an in Brooklyn 99 theme and that credentials or clues are hidden elsewhere.
 
-![note_to_jake.txt contents](images/note_to_jake.png)
+![note_to_jake.txt contents](<img width="827" height="125" alt="note_to_jake txt contents" src="https://github.com/user-attachments/assets/5e3083dc-4568-4b6c-be30-e5c0e6480ea5" />
+)
 
 ---
 
@@ -85,9 +89,11 @@ Browsing to http://10.48.166.183 revealed a webpage with a Brooklyn Nine-Nine po
 
 This was a direct hint to extract hidden data from the image brooklyn99.jpg.
 
-![Brooklyn Nine-Nine poster on web page](images/checking_webpage.png)
+![Brooklyn Nine-Nine poster on web page](<img width="942" height="632" alt="Brooklyn Nine-Nine poster on web page" src="https://github.com/user-attachments/assets/3020aade-bd3e-4f34-b267-65db8cf9aea7" />
+)
 
-![Page source comment hinting at steganography](images/view_source_webpage.png)
+![Page source comment hinting at steganography](<img width="940" height="50" alt="Page source comment hinting at steganography" src="https://github.com/user-attachments/assets/dd66ceb9-fb03-4b5f-8ad8-daf35995e78b" />
+)
 
 ### Extracting Hidden Data
 
@@ -117,9 +123,11 @@ Holts Password:
 fluffydog12@ninenine
 ```
 
-![StegSeek extraction output](images/stegseek_brooklyn99_webpage.png)
+![StegSeek extraction output](<img width="917" height="127" alt="StegSeek extraction output" src="https://github.com/user-attachments/assets/0d0c0a94-3bdd-4bf7-a91e-bb81de79ff59" />
+)
 
-![Recovered Holt password file](images/holt_password.png)
+![Recovered Holt password file](<img width="516" height="121" alt="Recovered Holt password file" src="https://github.com/user-attachments/assets/73cc8234-1be0-4a25-9ec4-0d52a228b00c" />
+)
 
 ---
 
@@ -138,7 +146,8 @@ Result:
 1 of 1 target successfully completed, 1 valid password found
 ```
 
-![Hydra output with cracked SSH credentials](images/hydra_output.png)
+![Hydra output with cracked SSH credentials](<img width="911" height="277" alt="Hydra output with cracked SSH credentials" src="https://github.com/user-attachments/assets/c10055ba-636f-4260-a146-e2ea38ea56fa" />
+)
 
 ---
 
@@ -158,7 +167,8 @@ jake@brookly_nine_nine:~$ whoami
 jake
 ```
 
-![Successful SSH login as jake](images/jake_login_ssh.png)
+![Successful SSH login as jake](<img width="782" height="255" alt="Successful SSH login as jake" src="https://github.com/user-attachments/assets/d93eab62-fc8e-46cd-b6ac-00cdff5104ce" />
+)
 
 ---
 
@@ -179,7 +189,8 @@ ee11cbb19052e40b07aac0ca060c23ee
 
 User flag: `ee11cbb19052e40b07aac0ca060c23ee`
 
-![user.txt flag retrieval](images/user_flag.png)
+![user.txt flag retrieval](<img width="592" height="182" alt="user txt flag retrieval" src="https://github.com/user-attachments/assets/35ae8d9e-1e55-463d-895a-d3868733da7e" />
+)
 
 ---
 
@@ -217,11 +228,14 @@ Opened a file with less via sudo then from within the pager used the ! command t
 
 This spawned a root shell.
 
-![Permission denied accessing /root](images/root_permission_denied.png)
+![Permission denied accessing /root](<img width="703" height="32" alt="Permission denied accessing root" src="https://github.com/user-attachments/assets/1abc1d69-ef13-45c4-8de9-b38698380d29" />
+)
 
-![sudo -l output showing NOPASSWD on /usr/bin/less](images/sudo_-l_output.png)
+![sudo -l output showing NOPASSWD on /usr/bin/less](<img width="910" height="112" alt="sudo -l output" src="https://github.com/user-attachments/assets/d4440392-3544-4436-8bf3-a8320ecbbd6a" />
+)
 
-![GTFOBins exploitation via less to spawn a root shell](images/gtobins.png)
+![GTFOBins exploitation via less to spawn a root shell](<img width="718" height="808" alt="gtobins" src="https://github.com/user-attachments/assets/49048106-6ca9-4045-9f7f-8eb13d77a709" />
+)
 
 ---
 
@@ -250,7 +264,8 @@ Enjoy!!
 
 Root flag: 63a9f0ea7bb98050796b649e85481845
 
-![Root shell and root.txt flag](images/root_flag.png)
+![Root shell and root.txt flag](<img width="916" height="263" alt="Root shell and root txt flag" src="https://github.com/user-attachments/assets/a3be3def-bf13-4351-a1a0-2cb10f9a2c9c" />
+)
 
 ---
 
