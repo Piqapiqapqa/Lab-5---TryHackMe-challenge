@@ -59,7 +59,7 @@ ftp> get note_to_jake.txt
 
 ![FTP anonymous login](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/9cddab90d52fcade6d9968b91154c7a332790829/FTP%20anonymous%20login.png)
 
-![FTP directory listing and file transfer](<img width="917" height="382" alt="FTP directory listing and file transfer" src="https://github.com/user-attachments/assets/60008eec-2ab6-4ac3-9e4f-cbb7f9ad2013" />
+![FTP directory listing and file transfer](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/35621af69ae0c68f59fa331a52a7e4725f3bc364/FTP%20directory%20listing%20and%20file%20transfer.png
 )
 
 ---
@@ -72,7 +72,7 @@ cat note_to_jake.txt
 
 **Contents :** A message from Amy warning Jake that his password is too weak and that Holt will be upset if someone hacks into the nine nine hinting at an in Brooklyn 99 theme and that credentials or clues are hidden elsewhere.
 
-![note_to_jake.txt contents](<img width="827" height="125" alt="note_to_jake txt contents" src="https://github.com/user-attachments/assets/5e3083dc-4568-4b6c-be30-e5c0e6480ea5" />
+![note_to_jake.txt contents](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/35621af69ae0c68f59fa331a52a7e4725f3bc364/note_to_jake.txt%20contents.png
 )
 
 ---
@@ -87,10 +87,10 @@ Browsing to http://10.48.166.183 revealed a webpage with a Brooklyn Nine-Nine po
 
 This was a direct hint to extract hidden data from the image brooklyn99.jpg.
 
-![Brooklyn Nine-Nine poster on web page](<img width="942" height="632" alt="Brooklyn Nine-Nine poster on web page" src="https://github.com/user-attachments/assets/3020aade-bd3e-4f34-b267-65db8cf9aea7" />
+![Brooklyn Nine-Nine poster on web page](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/35621af69ae0c68f59fa331a52a7e4725f3bc364/Brooklyn%20Nine-Nine%20poster%20on%20web%20page.png
 )
 
-![Page source comment hinting at steganography](<img width="940" height="50" alt="Page source comment hinting at steganography" src="https://github.com/user-attachments/assets/dd66ceb9-fb03-4b5f-8ad8-daf35995e78b" />
+![Page source comment hinting at steganography](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/35621af69ae0c68f59fa331a52a7e4725f3bc364/Page%20source%20comment%20hinting%20at%20steganography.png
 )
 
 ### Extracting Hidden Data
@@ -121,10 +121,10 @@ Holts Password:
 fluffydog12@ninenine
 ```
 
-![StegSeek extraction output](<img width="917" height="127" alt="StegSeek extraction output" src="https://github.com/user-attachments/assets/0d0c0a94-3bdd-4bf7-a91e-bb81de79ff59" />
+![StegSeek extraction output](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/35621af69ae0c68f59fa331a52a7e4725f3bc364/StegSeek%20extraction%20output.png
 )
 
-![Recovered Holt password file](<img width="516" height="121" alt="Recovered Holt password file" src="https://github.com/user-attachments/assets/73cc8234-1be0-4a25-9ec4-0d52a228b00c" />
+![Recovered Holt password file](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/35621af69ae0c68f59fa331a52a7e4725f3bc364/Recovered%20Holt%20password%20file.png
 )
 
 ---
@@ -144,7 +144,7 @@ Result:
 1 of 1 target successfully completed, 1 valid password found
 ```
 
-![Hydra output with cracked SSH credentials](<img width="911" height="277" alt="Hydra output with cracked SSH credentials" src="https://github.com/user-attachments/assets/c10055ba-636f-4260-a146-e2ea38ea56fa" />
+![Hydra output with cracked SSH credentials](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/35621af69ae0c68f59fa331a52a7e4725f3bc364/Hydra%20output%20with%20cracked%20SSH%20credentials.png
 )
 
 ---
@@ -165,7 +165,7 @@ jake@brookly_nine_nine:~$ whoami
 jake
 ```
 
-![Successful SSH login as jake](<img width="782" height="255" alt="Successful SSH login as jake" src="https://github.com/user-attachments/assets/d93eab62-fc8e-46cd-b6ac-00cdff5104ce" />
+![Successful SSH login as jake](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/35621af69ae0c68f59fa331a52a7e4725f3bc364/Successful%20SSH%20login%20as%20jake.png
 )
 
 ---
@@ -187,7 +187,7 @@ ee11cbb19052e40b07aac0ca060c23ee
 
 User flag: `ee11cbb19052e40b07aac0ca060c23ee`
 
-![user.txt flag retrieval](<img width="592" height="182" alt="user txt flag retrieval" src="https://github.com/user-attachments/assets/35ae8d9e-1e55-463d-895a-d3868733da7e" />
+![user.txt flag retrieval](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/35621af69ae0c68f59fa331a52a7e4725f3bc364/user.txt%20flag%20retrieval.png
 )
 
 ---
@@ -226,13 +226,13 @@ Opened a file with less via sudo then from within the pager used the ! command t
 
 This spawned a root shell.
 
-![Permission denied accessing /root](<img width="703" height="32" alt="Permission denied accessing root" src="https://github.com/user-attachments/assets/1abc1d69-ef13-45c4-8de9-b38698380d29" />
+![Permission denied accessing /root](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/35621af69ae0c68f59fa331a52a7e4725f3bc364/Permission%20denied%20accessing%20root.png
 )
 
-![sudo -l output showing NOPASSWD on /usr/bin/less](<img width="910" height="112" alt="sudo -l output" src="https://github.com/user-attachments/assets/d4440392-3544-4436-8bf3-a8320ecbbd6a" />
+![sudo -l output showing NOPASSWD on /usr/bin/less](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/35621af69ae0c68f59fa331a52a7e4725f3bc364/sudo%20-l%20output.png
 )
 
-![GTFOBins exploitation via less to spawn a root shell](<img width="718" height="808" alt="gtobins" src="https://github.com/user-attachments/assets/49048106-6ca9-4045-9f7f-8eb13d77a709" />
+![GTFOBins exploitation via less to spawn a root shell](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/35621af69ae0c68f59fa331a52a7e4725f3bc364/gtobins.png
 )
 
 ---
@@ -262,7 +262,7 @@ Enjoy!!
 
 Root flag: 63a9f0ea7bb98050796b649e85481845
 
-![Root shell and root.txt flag](<img width="916" height="263" alt="Root shell and root txt flag" src="https://github.com/user-attachments/assets/a3be3def-bf13-4351-a1a0-2cb10f9a2c9c" />
+![Root shell and root.txt flag](https://github.com/Piqapiqapqa/Lab-5---TryHackMe-challenge/blob/35621af69ae0c68f59fa331a52a7e4725f3bc364/Root%20shell%20and%20root.txt%20flag.png
 )
 
 ---
