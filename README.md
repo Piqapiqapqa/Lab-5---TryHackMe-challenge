@@ -35,7 +35,7 @@ Results:
 
 Key finding: **Anonymous FTP login is allowed** (`ftp-anon: Anonymous FTP login allowed (FTP code 230)`), and the FTP listing showed a file called `note_to_jake.txt`.
 
-nmap scan output.png
+![Nmap scan](nmap_scan_output.png)
 
 ---
 
